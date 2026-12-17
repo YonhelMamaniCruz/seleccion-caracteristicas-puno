@@ -1,0 +1,3 @@
+enfoque,roc_auc,de,ruido_elegido
+Fuera del pipeline (incorrecto),0.786771017543318,0.019126982072349127,0.0
+Dentro del pipeline (correcto),0.7804220557202777,0.018476376687147588,
