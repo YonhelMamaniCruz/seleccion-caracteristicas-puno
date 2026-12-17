@@ -1,0 +1,24 @@
+variable,coeficiente,razon_de_momios,descripcion
+vac_compra_feria,-0.23153397247464505,0.7933157441463211,Compra vacunas en ferias informales
+agr_rotacion_cultivos,-0.1907554024924077,0.8263346828381172,Rota sus cultivos
+log_gasto_pecuario_total,0.0026705616869149946,1.0026741308132603,Gasto pecuario total (log)
+pec_vacunas,0.06770989301998315,1.070054833069336,Vacuna a sus animales
+solicito_credito,0.07332405555716562,1.0760791898616149,Solicitó crédito
+log_gasto_reproduccion,0.08494060772479085,1.0886524072349038,Gasto en reproducción animal (log)
+educacion,0.09131127095192135,1.095609983749939,Nivel educativo (1 = sin nivel … 10 = universitaria)
+log_gasto_otros_veterinarios,0.09242890913816021,1.096835163831492,Gasto en otros productos veterinarios (log)
+usa_semen_certificado,0.09684967009367339,1.101694743504151,Usa semen o embriones certificados
+plag_recomendado_especialista,0.10710768399881587,1.1130541061432044,Un especialista le recomienda los plaguicidas
+miembros_hogar,0.10729389922884404,1.113261393069006,Número de miembros del hogar
+vac_recomienda_veterinario,0.1082197351036377,1.1142925676802984,Un veterinario le recomienda las vacunas
+pec_suplementos,0.1084332096092604,1.114530466127026,Da suplementos a sus animales
+agr_manejo_integrado_plagas,0.12858802672484473,1.1372215227714204,Aplica manejo integrado de plagas
+vac_sigue_etiqueta,0.1492900049638708,1.1610096389500755,Sigue la etiqueta al aplicar vacunas
+sabe_identificar_alimentos,0.181732952225781,1.1992938823506152,Sabe que sus alimentos deben estar identificados
+estado_informo_contaminacion,0.1885292904943955,1.2074724499336824,El Estado le informó sobre contaminación de alimentos
+semilla_donada,0.1949084913665147,1.215199780130346,Recibió semillas donadas por una institución
+tiene_certificacion_calidad,0.22030557168533732,1.2464575545355505,Sus productos tienen certificación de calidad
+cria_aves,0.22900719859256757,1.2573510901354736,Cría aves de corral
+log_gasto_total,0.3098104924617258,1.363166759276047,Gasto total en la actividad agropecuaria (log)
+zona_selva,0.3400603714828974,1.4050324118933983,Vive en la zona de selva de Puno
+pertenece_asociacion,0.3628766477912791,1.4374585346195525,Pertenece a una asociación o cooperativa
