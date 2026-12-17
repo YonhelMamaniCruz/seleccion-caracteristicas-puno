@@ -5,14 +5,14 @@
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
 \usepackage{microtype}
-\usepackage[margin=2cm,bottom=2.2cm]{geometry}
+\usepackage[margin=1.6cm,top=1.4cm,bottom=1.9cm]{geometry}
 \usepackage{array}
 \usepackage{booktabs}
 \usepackage{url}
 \usepackage[hidelinks]{hyperref}
 
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{0.5em}
+\setlength{\parskip}{0.25em}
 
 % Pie de página con la fuente de datos (sin paquetes extra)
 \makeatletter
@@ -23,9 +23,9 @@
 \makeatother
 
 % Título de sección
-\newcommand{\seccion}[1]{\vspace{0.3em}\textbf{#1}\par}
-% Enlace del video: reemplazar cuando el video esté en YouTube
-\newcommand{\enlacevideo}{[pendiente: enlace de YouTube]}
+\newcommand{\seccion}[1]{\vspace{0.1em}\textbf{#1}\par}
+% Enlace del video en YouTube
+\newcommand{\enlacevideo}{{\small\url{https://youtu.be/yv3nEY4uGSc}}}
 
 \begin{document}
 
@@ -52,7 +52,7 @@ Semestre: & VIII \\
 
 \seccion{Enlaces}
 \begin{tabular}[t]{@{}>{\bfseries}l l}
-Video (YouTube, público):       & \enlacevideo \\
+Video (YouTube):                & \enlacevideo \\
 Repositorio (GitHub, público):  & {\small\url{https://github.com/YonhelMamaniCruz/seleccion-caracteristicas-puno}} \\
 \end{tabular}
 
@@ -96,9 +96,18 @@ entregables/                & Diapositivas (PPTX y PDF), ficha de entrega y su c
 e instalar con \texttt{pip install -r requirements.txt}. 3) Abrir la carpeta en Positron y ejecutar \emph{Run All}
 en el notebook (unos 3 minutos; resultados reproducibles con semillas fijas).
 
+\seccion{Solicitud de revisión}
+\begin{minipage}{\linewidth}\small
+Estimado Ing. Fred Torres Cruz: con todo respeto le solicito considerar este trabajo de recuperación al revisar mi
+calificación. En la primera entrega obtuve 11 y desaprobé la primera unidad, por lo que necesito mejorar mi nota
+para aprobar el curso. Esta vez rehíce el trabajo completo: usé datos reales de la ENA, apliqué la selección de
+características dentro de pipelines, comparé los métodos de filtro, envoltura y embebido, demostré el efecto de la
+fuga de datos, evalué el modelo con un año que no se usó para entrenar (2022) y documenté todo en un repositorio
+reproducible y en un video explicativo de 26 minutos. Agradezco de antemano su tiempo y su consideración.
+\end{minipage}
+
 \seccion{Historial de trabajo}
-Un commit por cada una de las 10 etapas del proceso de ciencia de datos: (1) estructura, (2) carga, (3) integración,
-(4) limpieza, (5) análisis exploratorio, (6) pipeline de selección, (7) modelado y comparaciones, (8) evaluación,
-(9) notebook e interpretación y (10) entregables y documentación.
+Un commit por cada una de las 10 etapas: estructura, carga, integración, limpieza, EDA, pipeline, modelado,
+evaluación, notebook y entregables.
 
 \end{document}

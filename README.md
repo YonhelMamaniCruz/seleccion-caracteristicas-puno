@@ -7,11 +7,24 @@
 **Tema:** Selección de características con pipelines  
 **Herramientas:** Python, scikit-learn, Positron
 
+## Índice
+
+1. [Entregables](#entregables)
+2. [Pregunta](#pregunta)
+3. [Resultados principales](#resultados-principales)
+4. [Fundamentos teóricos (resumen)](#fundamentos-teóricos-resumen)
+5. [Datos](#datos)
+6. [El pipeline](#el-pipeline)
+7. [Estructura](#estructura)
+8. [Cómo reproducir](#cómo-reproducir)
+9. [Limitaciones](#limitaciones)
+10. [Referencias](#referencias)
+
 ## Entregables
 
 | Entregable | Enlace |
 |---|---|
-| Video explicativo (YouTube) | *pendiente: se agregará al publicarlo* |
+| Video explicativo (YouTube) | [https://youtu.be/yv3nEY4uGSc](https://youtu.be/yv3nEY4uGSc) |
 | Diapositivas | [PDF](entregables/Presentacion_Seleccion_Caracteristicas.pdf) · [PPTX](entregables/Presentacion_Seleccion_Caracteristicas.pptx) |
 | Ficha de entrega (una página) | [entregables/Ficha_Entrega_Yonhel_Mamani_Cruz.pdf](entregables/Ficha_Entrega_Yonhel_Mamani_Cruz.pdf) |
 | Notebook con la teoría y el análisis completo | [notebooks/seleccion_caracteristicas_puno.ipynb](notebooks/seleccion_caracteristicas_puno.ipynb) |
