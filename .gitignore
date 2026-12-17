@@ -1,0 +1,19 @@
+# Entorno virtual
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Archivos temporales de Office y de LaTeX
+~$*
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+
+# Sistema operativo
+Thumbs.db
+desktop.ini
