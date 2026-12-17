@@ -17,3 +17,7 @@ __pycache__/
 # Sistema operativo
 Thumbs.db
 desktop.ini
+
+# Datos originales pesados: el .sav de la ENA (14.7 GB) y el extracto intermedio de Puno
+data/raw/*.sav
+data/interim/

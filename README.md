@@ -14,6 +14,15 @@ elegir qué variables usa el modelo (métodos de filtro, envoltura y embebidos) 
 esa elección **solo con los datos de entrenamiento**, para evitar la fuga de datos.
 El ejemplo usa datos reales de una encuesta oficial del INEI aplicados a una problemática de Puno.
 
+## Datos
+
+**Encuesta Nacional Agropecuaria (ENA)** del Instituto Nacional de Estadística e Informática (INEI).
+Microdatos: https://proyectos.inei.gob.pe/microdatos/ → Consulta por encuestas → ENA.
+
+Se usó el archivo consolidado `ENA_2014_2024.sav` (SPSS, 14.7 GB, 3.8 millones de filas y
+1 679 variables). Por su tamaño **no se sube al repositorio**: se coloca en `data/raw/` y
+`src/carga.py` extrae las filas de Puno (código de departamento `CCDD = 21`).
+
 ## Estructura
 
 ```
